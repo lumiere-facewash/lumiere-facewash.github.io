@@ -1,1 +1,3 @@
-# lumiere-facewash.github.io
+# Lumière Face Wash
+
+Student pharmacy project website.

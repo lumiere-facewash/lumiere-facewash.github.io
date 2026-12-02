@@ -1,0 +1,153 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light"><style>:root{color-scheme:light}html{background:#fbf3ea}</style><title>Our Story | Lumière Face Wash</title><meta name="description" content="Lumière Face Wash and the Lumière Face Care collection."><meta name="viewport" content="width=device-width, initial-scale=1"><style>html, body { margin: 0; } </style><style>
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: #fbf3ea; }
+.lum { --lum-brown: #5a341c; --lum-cream: #fbf3ea; --lum-sand: #f1dfcb; --lum-gold: #c8a46a; color: var(--lum-brown); background: var(--lum-cream); font-family: Georgia, 'Times New Roman', serif; line-height: 1.6; min-height: 100vh; }
+.lum h1, .lum h2, .lum h3 { font-weight: 400; margin: 0 0 12px; line-height: 1.1; letter-spacing: -0.01em; }
+.lum h1 { font-size: 44px; } .lum h2 { font-size: 30px; } .lum h3 { font-size: 20px; }
+.lum em { font-style: italic; }
+.lum p { margin: 0 0 14px; }
+.lum a { color: inherit; }
+.lum-top { background: var(--lum-brown); color: #f6e7d2; text-align: center; font-size: 13px; padding: 8px 12px; font-family: system-ui, sans-serif; }
+.lum-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding: 14px 24px; background: #f7e9d9; }
+.lum-logo { text-decoration: none; display: flex; flex-direction: column; line-height: 1; }
+.lum-logo span { font-size: 30px; } .lum-logo small { font-size: 10px; letter-spacing: .3em; font-family: system-ui, sans-serif; margin-top: 4px; }
+.lum-nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-family: system-ui, sans-serif; font-size: 14px; }
+.lum-nav a { text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; border-bottom: 2px solid transparent; }
+.lum-nav a[aria-current="page"] { border-bottom-color: var(--lum-brown); }
+.lum-eyebrow { font-family: system-ui, sans-serif; text-transform: uppercase; letter-spacing: .25em; font-size: 12px; }
+.lum-lead { font-size: 18px; }
+.lum-sub { font-family: system-ui, sans-serif; letter-spacing: .2em; text-transform: uppercase; font-size: 13px; }
+.lum-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: var(--lum-brown); color: #fff !important; text-decoration: none; border-radius: 999px; font-family: system-ui, sans-serif; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; }
+.lum-btn-light { background: transparent; color: var(--lum-brown) !important; border: 1px solid var(--lum-brown); }
+.lum-hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 24px; padding: 40px 24px; max-width: 1100px; margin: 0 auto; }
+.lum-hero h1 { font-size: 76px; }
+.lum-hero-img, .lum-product-img { width: 100%; height: auto; border-radius: 24px; display: block; }
+.lum-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+.lum-strip-item { background: var(--lum-sand); border-radius: 16px; padding: 16px; text-align: center; font-size: 14px; display: flex; flex-direction: column; gap: 4px; }
+.lum-strip-item span { font-size: 24px; }
+.lum-section { max-width: 1100px; margin: 0 auto; padding: 40px 24px; }
+.lum-narrow { max-width: 720px; }
+.lum-card { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: center; background: #fff7ee; border-radius: 24px; padding: 20px; margin-top: 20px; }
+.lum-card img { width: 100%; border-radius: 16px; display: block; }
+.lum-product { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
+.lum-facts { list-style: none; padding: 0; margin: 20px 0 0; border-top: 1px solid var(--lum-gold); }
+.lum-facts li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid var(--lum-gold); }
+.lum-facts span { font-family: system-ui, sans-serif; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; }
+.lum-facts strong { font-weight: 600; overflow-wrap: anywhere; }
+.lum-grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 16px; }
+.lum-tile { background: var(--lum-sand); border-radius: 20px; padding: 20px; }
+.lum-icon { display: inline-flex; width: 48px; height: 48px; align-items: center; justify-content: center; border-radius: 50%; background: #fff7ee; font-size: 22px; margin-bottom: 10px; }
+.lum-two { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.lum-steps { list-style: none; padding: 0; margin: 0; }
+.lum-steps li { display: flex; gap: 14px; align-items: center; padding: 10px 0; }
+.lum-steps li span { flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--lum-brown); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; font-size: 14px; }
+.lum-ingr { padding-left: 20px; margin: 0 0 14px; }
+.lum-note { font-family: system-ui, sans-serif; font-size: 13px; opacity: .8; }
+.lum-pack { display: grid; grid-template-columns: 280px 1fr; gap: 32px; align-items: center; }
+.lum-pack img { width: 100%; border-radius: 20px; display: block; }
+.lum-values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.lum-footer { text-align: center; padding: 32px 24px; background: #f7e9d9; font-size: 14px; }
+.lum-logo-sm { font-size: 20px; }
+@media (max-width: 800px) {
+  .lum h1 { font-size: 36px; } .lum-hero h1 { font-size: 56px; } .lum h2 { font-size: 26px; }
+  .lum-hero, .lum-product, .lum-two, .lum-pack, .lum-card, .lum-values { grid-template-columns: 1fr; }
+  .lum-strip, .lum-grid4 { grid-template-columns: 1fr 1fr; }
+  .lum-card { padding: 16px; } .lum-card img { max-width: 240px; }
+  .lum-pack img { max-width: 260px; }
+}
+
+.lum-svg { width: 26px; height: 26px; display: block; }
+.lum-icon .lum-svg { width: 24px; height: 24px; }
+.lum-strip-item { align-items: center; }
+.lum-card img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; }
+.lum-pack img { aspect-ratio: 1 / 1.2; object-fit: cover; }
+@media (max-width: 800px) { .lum-card img { max-width: 240px; } .lum-pack img { max-width: 260px; } }
+.lum-card { grid-template-columns: 160px 1fr; }
+.lum-card img { aspect-ratio: 510 / 1100; max-width: 160px; }
+.lum-pack img { aspect-ratio: 580 / 1120; }
+@media (max-width: 800px) { .lum-card { grid-template-columns: 1fr; } .lum-card img { max-width: 160px; } .lum-pack img { max-width: 220px; } }
+.lum-card img { aspect-ratio: 435 / 1100; max-width: 140px; }
+@media (max-width: 800px) { .lum-card img { max-width: 140px; } }
+.lum-card { grid-template-columns: 140px 1fr; }
+@media (max-width: 800px) { .lum-card { grid-template-columns: 1fr; } }
+.lum-line-img { width: 100%; height: auto; border-radius: 24px; display: block; margin: 16px 0 20px; }
+@media (max-width: 800px) { .lum-grid4.lum-coll { grid-template-columns: 1fr; } }
+
+.lum { background: linear-gradient(180deg, #fbf3ea 0%, #f8eadb 100%); }
+.lum-header { position: sticky; top: 0; z-index: 5; backdrop-filter: blur(8px); background: rgba(247,233,217,.92); border-bottom: 1px solid rgba(200,164,106,.4); }
+.lum-hero { padding: 64px 24px; gap: 48px; }
+.lum-hero-img { box-shadow: 0 30px 60px -30px rgba(90,52,28,.45); }
+.lum-section { padding: 56px 24px; }
+.lum-rule { width: 64px; height: 2px; background: var(--lum-gold); margin: 14px 0 24px; }
+.lum-strip-item, .lum-tile { border: 1px solid rgba(200,164,106,.35); }
+.lum-pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; margin-top: 8px; }
+.lum-pcard { background: #fff7ee; border: 1px solid rgba(200,164,106,.35); border-radius: 22px; padding: 14px 14px 18px; transition: transform .25s ease, box-shadow .25s ease; }
+.lum-pcard:hover { transform: translateY(-4px); box-shadow: 0 18px 30px -20px rgba(90,52,28,.5); }
+.lum-pimg { aspect-ratio: 1 / 1.1; border-radius: 16px; overflow: hidden; background: var(--lum-sand); margin-bottom: 14px; }
+.lum-pimg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lum-pcard h3 { font-size: 19px; margin-bottom: 6px; }
+.lum-ptag { font-size: 14px; margin: 0 0 6px; }
+.lum-psize { font-family: system-ui, sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; opacity: .75; margin: 0; }
+.lum-btn { transition: transform .2s ease, background .2s ease; } .lum-btn:hover { transform: translateY(-2px); background: #7a4a2b; }
+@keyframes lum-fade { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.lum main > * { animation: lum-fade .7s ease both; }
+@media (prefers-reduced-motion: reduce) { .lum main > *, .lum-pcard, .lum-btn { animation: none; transition: none; } }
+@media (max-width: 800px) { .lum-hero { padding: 32px 24px; gap: 28px; } .lum-section { padding: 40px 24px; } .lum-pgrid { grid-template-columns: 1fr 1fr; gap: 12px; } .lum-pcard h3 { font-size: 16px; } .lum-ptag { font-size: 13px; } }
+.lum-pimg { aspect-ratio: 1 / 1.15; display: flex; align-items: center; justify-content: center; } .lum-pimg img { object-fit: contain; }
+.lum-pimg { aspect-ratio: 4 / 5; display: block; }
+.lum-pimg img { object-fit: cover; object-position: center 25%; }
+
+.lum-poster { text-align: center; }
+.lum-poster img { width: 100%; max-width: 560px; height: auto; border-radius: 22px; box-shadow: 0 18px 50px rgba(90,52,28,.16); }
+</style><style>/* luxury polish */
+:root{--espresso:#3a2214;--gold:#b8924f;--goldl:#d9bd8a}
+body,.lum{background:linear-gradient(180deg,#fcf6ee 0%,#f7ebdc 100%)!important}
+.lum{font-family:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;line-height:1.75;color:#4a2b17;-webkit-font-smoothing:antialiased}
+.lum h1,.lum h2,.lum h3{font-weight:400;letter-spacing:.005em;color:var(--espresso)}
+.lum-hero h1{font-size:72px;line-height:1.02;letter-spacing:-.01em}
+.lum h2{font-size:34px;margin-bottom:14px}
+
+.lum-top{background:var(--espresso);color:var(--goldl);letter-spacing:.28em;text-transform:uppercase;font-size:11px;padding:10px 12px}
+.lum-header{background:rgba(252,246,238,.94)!important;border-bottom:1px solid rgba(184,146,79,.45)!important;padding:18px 32px}
+.lum-logo span{font-size:30px;letter-spacing:.04em;color:var(--espresso)}
+.lum-logo small{letter-spacing:.5em;color:var(--gold);font-size:9px;margin-top:6px}
+.lum-nav{letter-spacing:.14em;text-transform:uppercase;font-size:12px;gap:4px 28px}
+.lum-nav a{border-bottom-width:1px}
+.lum-nav a[aria-current="page"]{border-bottom-color:var(--gold);color:var(--espresso)}
+.lum-eyebrow{color:var(--gold);letter-spacing:.34em;font-size:11px;display:flex;align-items:center;gap:14px}
+.lum-eyebrow::before{content:"";width:32px;height:1px;background:var(--gold)}
+.lum-sub{letter-spacing:.32em;color:#7a5a38;font-size:12px}
+.lum-lead{font-size:19px;color:#5b3a22;max-width:34em}
+.lum-btn{background:var(--espresso);border:1px solid var(--espresso);letter-spacing:.2em;font-size:12px;min-height:52px;padding:0 34px;box-shadow:0 14px 26px -16px rgba(58,34,20,.7)}
+.lum-btn:hover{background:var(--gold)!important;border-color:var(--gold)}
+.lum-btn-light{background:transparent!important;box-shadow:none;color:var(--espresso)!important;border-color:var(--gold)}
+.lum-hero{padding:80px 32px;gap:64px}
+.lum-hero-img,.lum-product-img,.lum-line-img{border-radius:6px;box-shadow:0 40px 70px -40px rgba(58,34,20,.55);outline:1px solid rgba(184,146,79,.55);outline-offset:10px}
+.lum-section{padding:72px 32px}
+.lum-strip{gap:0;border-top:1px solid rgba(184,146,79,.45);border-bottom:1px solid rgba(184,146,79,.45);padding:0 32px;max-width:1100px}
+.lum-strip-item{background:transparent!important;border:0!important;border-radius:0;padding:26px 12px;font-size:13px;letter-spacing:.06em;color:var(--espresso);border-right:1px solid rgba(184,146,79,.3)!important}
+.lum-strip-item:last-child{border-right:0!important}
+.lum-tile{background:linear-gradient(160deg,#f6e6d2,#fbf1e4)!important;border:1px solid rgba(184,146,79,.4)!important;border-radius:10px;padding:26px 22px}
+.lum-icon{background:transparent;border:1px solid var(--gold);color:var(--espresso)}
+.lum-pcard,.lum-card{background:#fffaf3!important;border:1px solid rgba(184,146,79,.4)!important;border-radius:10px}
+.lum-pcard:hover{box-shadow:0 26px 40px -26px rgba(58,34,20,.55)}
+.lum-pimg{border-radius:6px}
+.lum-pcard h3{letter-spacing:.02em}
+.lum-psize{color:var(--gold);opacity:1;letter-spacing:.2em}
+.lum-facts{border-top:1px solid var(--gold)}
+.lum-facts li{border-bottom:1px solid rgba(184,146,79,.55);padding:16px 0}
+.lum-facts span{letter-spacing:.2em;color:#7a5a38;font-size:12px}
+.lum-steps li span{background:transparent;border:1px solid var(--gold);color:var(--espresso)}
+.lum-pack img{border-radius:6px;outline:1px solid rgba(184,146,79,.55);outline-offset:8px;box-shadow:0 30px 50px -34px rgba(58,34,20,.5)}
+.lum-footer{background:var(--espresso)!important;color:#e6d2b2;padding:48px 24px;letter-spacing:.06em;border-top:3px double var(--gold)}
+.lum-footer a{color:var(--goldl)}
+.lum-note{opacity:.75}
+@media (max-width:800px){
+.lum-hero h1{font-size:50px}.lum h2{font-size:28px}
+.lum-hero{padding:40px 24px;gap:36px}.lum-section{padding:48px 24px}
+.lum-header{padding:14px 20px}.lum-nav{letter-spacing:.1em;font-size:11px;gap:0 18px}
+.lum-strip{grid-template-columns:1fr 1fr;padding:0 16px}
+.lum-strip-item{border-right:0!important;border-bottom:1px solid rgba(184,146,79,.3)!important}
+.lum-hero-img,.lum-product-img,.lum-line-img{outline-offset:6px;margin-left:6px;width:calc(100% - 12px)}
+}
+</style><style>.lm-js .lm-rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.lm-js .lm-rv.lm-in{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){.lm-js .lm-rv{opacity:1;transform:none;transition:none}}</style></head><body><div class="lum"><div class="lum-top">✦ Gentle care. Balanced skin. ✦</div><header class="lum-header"><a href="index.html" class="lum-logo"><span>Lumière</span><small>FACE WASH</small></a><nav class="lum-nav" aria-label="Pages"><a href="index.html">Home</a><a href="product.html">Our Product</a><a href="story.html" aria-current="page">Our Story</a><a href="contact.html">Contact</a></nav></header><main><section class="lum-section lum-narrow"><p class="lum-eyebrow">Our story</p><h1>Skincare that feels like a <em>ritual</em></h1><p class="lum-lead">Lumière means &quot;light&quot; in French. The brand started from one idea: a daily face wash should feel fresh, simple and gentle.</p><p>Lumière Face Wash is a student pharmacy project. We built it for oily skin, with a short ingredient list and a clear routine: cleanse, refresh, balance.</p></section><section class="lum-section lum-values"><div class="lum-tile"><h3>Cleanse</h3><p>Removes excess oil, dirt and impurities.</p></div><div class="lum-tile"><h3>Refresh</h3><p>Leaves skin feeling fresh after every wash.</p></div><div class="lum-tile"><h3>Balance</h3><p>Helps maintain the skin&#x27;s natural balance.</p></div></section><section class="lum-section lum-narrow"><h2>Our approach</h2><p>A simple formula, made for oily skin only: Sodium Laureth Sulfate (SLES 70%), Glycerin, Sodium Chloride, Purified Water.</p></section></main><footer class="lum-footer"><span class="lum-logo-sm">Lumière</span> Face Wash · Cleanse · Refresh · Balance<br/><small>A student pharmacy project.</small></footer></div><script>(function(){if(!("IntersectionObserver"in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;var h=innerHeight,els=[].slice.call(document.querySelectorAll(".lum-section")).filter(function(e){return e.getBoundingClientRect().top>h*.9});if(!els.length)return;document.documentElement.classList.add("lm-js");var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("lm-in");o.unobserve(x.target)}})},{threshold:.08});els.forEach(function(e){e.classList.add("lm-rv");o.observe(e)});setTimeout(function(){els.forEach(function(e){e.classList.add("lm-in")})},8000)})()</script></body></html>
